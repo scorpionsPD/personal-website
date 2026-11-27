@@ -7,7 +7,7 @@ import { createMetadata } from "../../../lib/seo";
 export const metadata = createMetadata({
   title: "Writing | Pradeep Dahiya",
   description:
-    "Stories from building Vamiq, OnQ and AXOS, and essays on private AI, app distribution and software that organisations can control.",
+    "Stories from building Vamiq and OnQ, and essays on app distribution and software that organisations can control.",
   path: "/blog",
   image: "/og/writing.jpg",
   imageAlt: "Writing by Pradeep Dahiya"
@@ -29,7 +29,7 @@ export default function BlogPage() {
       <PageIntro
         eyebrow="Writing"
         title="Stories from the build, and essays on control."
-        lead="Short, true stories from shipping ScotiTech's products, and longer pieces on private AI, app distribution and software organisations can own."
+        lead="Short, true stories from shipping ScotiTech's products, and longer pieces on app distribution and software organisations can own."
       />
 
       {lead && (
@@ -88,7 +88,7 @@ export default function BlogPage() {
       {essays.length > 0 && (
         <section className="border-t border-line bg-surface py-20 md:py-28">
           <Container>
-            <SectionHeading eyebrow="Essays" title="On private AI, distribution and systems." />
+            <SectionHeading eyebrow="Essays" title="On distribution and systems." />
             <ul className="mt-10 divide-y divide-line border-y border-line">
               {essays.map((post) => (
                 <li key={post.slug}>

@@ -7,7 +7,7 @@ import { createMetadata } from "../../../lib/seo";
 export const metadata = createMetadata({
   title: "Work | Pradeep Dahiya",
   description:
-    "What Pradeep Dahiya builds at ScotiTech: Vamiq for Apple devices and private apps, OnQ for live queues and AXOS, a private AI workspace.",
+    "What Pradeep Dahiya builds at ScotiTech: Vamiq for company iPhones, iPads, Macs and Windows PCs, and OnQ for live queues.",
   path: "/work"
 });
 
@@ -19,14 +19,7 @@ const visuals = {
     height: vamiqMedia.poster.height,
     alt: vamiqMedia.poster.alt
   },
-  onq: onqScreens[0],
-  axos: {
-    label: "AXOS Workspace",
-    src: "/images/axos/axos-workspace-1200.webp",
-    width: 1200,
-    height: 772,
-    alt: "The AXOS workspace: mail, drive, calendar, chat, video, tasks and contacts in one place"
-  }
+  onq: onqScreens[0]
 };
 
 const principles = [
@@ -50,7 +43,7 @@ export default function WorkPage() {
       <PageIntro
         eyebrow="Work"
         title="Products I build, and why."
-        lead="Each product grew out of a real problem I kept seeing: companies losing control of their devices and apps, organisations sending their work to someone else's AI, and people losing their evenings to a queue."
+        lead="Each product grew out of a real problem I kept seeing: companies losing control of their devices and apps, and people losing their evenings to a queue."
       />
 
       <section className="pb-8">

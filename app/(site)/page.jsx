@@ -9,10 +9,10 @@ import { createMetadata, siteUrl } from "../../lib/seo";
 export const metadata = createMetadata({
   title: "Pradeep Dahiya | Founder & Software Architect, ScotiTech",
   description:
-    "Pradeep Dahiya is founder and software architect of ScotiTech. He builds Vamiq for Apple device management and private apps, OnQ for live queues, and AXOS, a private AI workspace."
+    "Pradeep Dahiya is founder and software architect of ScotiTech. He builds Vamiq, device management for small businesses, and OnQ for live queues, and offers independent technical advice."
 });
 
-const [vamiq, onq, axos] = products;
+const [vamiq, onq] = products;
 const forttuna = awards.find((item) => item.id === "forttuna");
 
 const vamiqParts = [
@@ -102,7 +102,7 @@ export default function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="What I build"
-            title="Three products, one idea."
+            title="Two products, one idea."
             lead="People should control the systems they depend on. Each of these is a ScotiTech product, built to hand that control back."
           />
 
@@ -176,33 +176,25 @@ export default function HomePage() {
               </div>
             </article>
 
-            {/* AXOS */}
-            <article id="axos" className="flex scroll-mt-24 flex-col overflow-hidden rounded-[22px] border border-line bg-canvas">
-              <div className="p-7 pb-0 md:p-9 md:pb-0">
-                <div className="flex items-center gap-3">
-                  <Image src={axos.logo} alt="" width={48} height={48} className="h-12 w-12 rounded-[12px] bg-surface p-1.5" />
-                  <div>
-                    <h3 className="text-[20px] font-semibold text-strong">{axos.name}</h3>
-                    <p className="text-[14px] text-muted">{axos.kind}</p>
-                  </div>
-                </div>
-                <p className="mt-7 font-display text-[30px] leading-[1.15] text-strong md:text-[34px]">{axos.line}</p>
-                <p className="mt-4 text-[17px] leading-7">{axos.summary}</p>
-                <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2">
-                  <TextLink href={axos.href}>About AXOS</TextLink>
-                  <TextLink href={axos.url}>{axos.urlLabel}</TextLink>
-                </div>
-              </div>
-              <div className="mt-auto pl-7 pt-10 md:pl-9">
-                <ProductFrame label="AXOS Command Centre" className="rounded-b-none rounded-r-none border-b-0 border-r-0">
-                  <Image
-                    src="/images/axos/axos-command-centre-1200.webp"
-                    width={1200}
-                    height={637}
-                    alt="The AXOS Command Centre: priority mail, meetings, work items and a morning brief"
-                    className="h-auto w-full"
-                  />
-                </ProductFrame>
+            {/* Advisory */}
+            <article id="advisory" className="flex scroll-mt-24 flex-col rounded-[22px] border border-line bg-canvas p-7 md:p-9">
+              <p className="text-[13px] font-semibold uppercase tracking-[0.12em] text-muted">Technical advisory</p>
+              <p className="mt-7 font-display text-[30px] leading-[1.15] text-strong md:text-[34px]">
+                A senior technical opinion, without hiring one.
+              </p>
+              <p className="mt-4 text-[17px] leading-7">
+                Architecture reviews, company devices and security basics, mobile app delivery, and a monthly
+                technical advisor for founders and owners without a senior technical person.
+              </p>
+              <ul className="mt-7 divide-y divide-line border-y border-line">
+                <li className="py-3.5 text-[15px] leading-6">A free 30-minute call first</li>
+                <li className="py-3.5 text-[15px] leading-6">A fixed price, agreed before any work starts</li>
+                <li className="py-3.5 text-[15px] leading-6">A written report you can share</li>
+              </ul>
+              <div className="mt-auto flex flex-wrap items-center gap-x-6 gap-y-3 pt-8">
+                <ButtonLink href="/advisory" variant="ink">
+                  See the advisory offer
+                </ButtonLink>
               </div>
             </article>
           </div>

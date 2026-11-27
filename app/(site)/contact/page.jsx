@@ -5,7 +5,7 @@ import { createMetadata } from "../../../lib/seo";
 const reasons = [
   {
     title: "Speaking and events",
-    body: "Talks and panels on private AI, Apple device management, app distribution and building a product company."
+    body: "Talks and panels on device management, app distribution and building a product company."
   },
   {
     title: "Advice and reviews",

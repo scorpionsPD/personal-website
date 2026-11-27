@@ -20,10 +20,9 @@ export const metadata = {
     "ScotiTech",
     "Vamiq",
     "OnQ",
-    "AXOS",
     "Apple device management",
     "private app store",
-    "private AI"
+    "technical advisory"
   ],
   category: "technology"
 };

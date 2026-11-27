@@ -6,7 +6,7 @@ import { createMetadata } from "../../../lib/seo";
 export const metadata = createMetadata({
   title: "About | Pradeep Dahiya",
   description:
-    "Pradeep Dahiya founded ScotiTech after more than thirteen years building production software, much of it for Apple platforms. He builds Vamiq, OnQ and AXOS.",
+    "Pradeep Dahiya founded ScotiTech after more than thirteen years building production software, much of it for Apple platforms. He builds Vamiq and OnQ.",
   path: "/about"
 });
 
@@ -14,10 +14,6 @@ const beliefs = [
   {
     title: "A company should decide what reaches its people's devices.",
     body: "That is Vamiq: a company's own app store and device management, under its own control."
-  },
-  {
-    title: "An organisation's knowledge should stay inside its walls.",
-    body: "That is AXOS: a private workspace where the AI runs on the organisation's own infrastructure."
   },
   {
     title: "Your time should be yours, even in a queue.",
@@ -75,11 +71,7 @@ export default function AboutPage() {
               <a href="/products/vamiq" className="font-medium text-brand underline underline-offset-4">
                 Vamiq
               </a>
-              , and grew into device management for iPhone, iPad and Mac. Along the way we built{" "}
-              <a href="/products/axos" className="font-medium text-brand underline underline-offset-4">
-                AXOS
-              </a>
-              , a private AI workspace, and{" "}
+              , and grew into device management for iPhone, iPad, Mac and Windows PCs. Along the way we built{" "}
               <a href="/products/onq" className="font-medium text-brand underline underline-offset-4">
                 OnQ
               </a>
@@ -96,7 +88,7 @@ export default function AboutPage() {
       <section className="py-20 md:py-28">
         <Container>
           <SectionHeading eyebrow="What I believe" title="Control belongs with the people who depend on the system." />
-          <div className="mt-12 grid gap-5 md:grid-cols-3">
+          <div className="mt-12 grid gap-5 md:grid-cols-2">
             {beliefs.map((item) => (
               <div key={item.title} className="rounded-[22px] border border-line bg-surface p-7">
                 <p className="font-display text-[22px] leading-snug text-strong">{item.title}</p>

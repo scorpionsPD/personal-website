@@ -12,7 +12,6 @@ const staticRoutes = [
   { path: "/advisory", priority: 0.85 },
   { path: "/products/vamiq", priority: 0.85 },
   { path: "/products/onq", priority: 0.8 },
-  { path: "/products/axos", priority: 0.8 },
   { path: "/about", priority: 0.85 },
   { path: "/blog", priority: 0.8 },
   { path: "/impact", priority: 0.7 },

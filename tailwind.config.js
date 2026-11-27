@@ -46,7 +46,6 @@ module.exports = {
         brand: { DEFAULT: "#5ccdbd", strong: "#8be3d6", soft: "#123330" },
         grade: "#002d35",
         vamiq: "#5ccdbd",
-        axos: "#7aa8d6",
         onq: { DEFAULT: "#82a9d2", amber: "#e6a84a" },
         accent: "#5ccdbd"
       },
