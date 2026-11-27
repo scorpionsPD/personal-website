@@ -25,7 +25,7 @@ const offers = [
     format: "Fixed scope",
     body:
       "How your team's iPhones, iPads, Macs and Windows PCs are set up, kept up to date and handed back, and what Cyber Essentials expects of them.",
-    outcome: "A short plan for new starters, leavers and lost devices that a small team can actually follow."
+    outcome: "A short plan for new starters, leavers and lost devices that your team can actually follow."
   },
   {
     title: "Mobile app delivery",
@@ -60,7 +60,7 @@ const steps = [
 
 const fit = {
   good: [
-    "Small and growing companies without a senior technical lead",
+    "Companies without a senior technical lead, or that want an independent second opinion",
     "Founders about to commit to a build, a rebuild or a supplier",
     "Teams shipping iOS apps, or managing Apple and Windows devices",
     "Leaders who want to use AI without losing control of their data",
@@ -68,8 +68,7 @@ const fit = {
   ],
   notFit: [
     "Building your app for you: I advise and review, I don't take on build projects",
-    "Formal certification or audit sign-off",
-    "Large enterprise programmes that need a consulting firm"
+    "Formal certification or audit sign-off"
   ]
 };
 

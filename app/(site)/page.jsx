@@ -9,7 +9,7 @@ import { createMetadata, siteUrl } from "../../lib/seo";
 export const metadata = createMetadata({
   title: "Pradeep Dahiya | Founder & Software Architect, ScotiTech",
   description:
-    "Pradeep Dahiya is founder and software architect of ScotiTech. He builds Vamiq, device management for small businesses, and OnQ for live queues, and advises companies on technology and AI."
+    "Pradeep Dahiya is founder and software architect of ScotiTech. He builds Vamiq, which helps businesses manage their devices, and OnQ for live queues, and advises companies on technology and AI."
 });
 
 const [vamiq, onq] = products;
