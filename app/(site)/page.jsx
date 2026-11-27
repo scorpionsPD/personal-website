@@ -9,7 +9,7 @@ import { createMetadata, siteUrl } from "../../lib/seo";
 export const metadata = createMetadata({
   title: "Pradeep Dahiya | Founder & Software Architect, ScotiTech",
   description:
-    "Pradeep Dahiya is founder and software architect of ScotiTech. He builds Vamiq, device management for small businesses, and OnQ for live queues, and offers independent technical advice."
+    "Pradeep Dahiya is founder and software architect of ScotiTech. He builds Vamiq, device management for small businesses, and OnQ for live queues, and advises companies on technology and AI."
 });
 
 const [vamiq, onq] = products;
@@ -178,13 +178,13 @@ export default function HomePage() {
 
             {/* Advisory */}
             <article id="advisory" className="flex scroll-mt-24 flex-col rounded-[22px] border border-line bg-canvas p-7 md:p-9">
-              <p className="text-[13px] font-semibold uppercase tracking-[0.12em] text-muted">Technical advisory</p>
+              <p className="text-[13px] font-semibold uppercase tracking-[0.12em] text-muted">Technical and AI advisory</p>
               <p className="mt-7 font-display text-[30px] leading-[1.15] text-strong md:text-[34px]">
                 A senior technical opinion, without hiring one.
               </p>
               <p className="mt-4 text-[17px] leading-7">
-                Architecture reviews, company devices and security basics, mobile app delivery, and a monthly
-                technical advisor for founders and owners without a senior technical person.
+                AI strategy and adoption, architecture reviews, company devices and security basics, mobile
+                app delivery, and a monthly advisor for founders and owners without a senior technical person.
               </p>
               <ul className="mt-7 divide-y divide-line border-y border-line">
                 <li className="py-3.5 text-[15px] leading-6">A free 30-minute call first</li>
@@ -266,8 +266,7 @@ export default function HomePage() {
             <SectionHeading eyebrow="About" title="From iOS lead to founder." />
             <div className="mt-6 space-y-5 text-[18px] leading-8">
               <p>
-                I have spent more than thirteen years building production software, much of it for
-                iPhone and iPad. Before ScotiTech I led iOS development in enterprise software, and I
+                I have 15 years’ experience building production software, much of it for iPhone and iPad. Before ScotiTech I led iOS development in enterprise software, and I
                 kept meeting the same problem: the hard part was rarely the app. It was getting it
                 safely onto the right devices, and keeping control once it was there.
               </p>

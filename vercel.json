@@ -11,16 +11,6 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/privacy-first-ai",
-      "destination": "/blog",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/private-ai-workspace-regulated-organisations",
-      "destination": "/blog",
-      "statusCode": 301
-    },
-    {
       "source": "/products/elderconnect-plus",
       "destination": "/work",
       "statusCode": 301

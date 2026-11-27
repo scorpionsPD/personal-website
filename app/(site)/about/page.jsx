@@ -6,7 +6,7 @@ import { createMetadata } from "../../../lib/seo";
 export const metadata = createMetadata({
   title: "About | Pradeep Dahiya",
   description:
-    "Pradeep Dahiya founded ScotiTech after more than thirteen years building production software, much of it for Apple platforms. He builds Vamiq and OnQ.",
+    "Pradeep Dahiya has 15 years’ experience in software, much of it on Apple platforms. He builds Vamiq and OnQ and advises companies on technology and AI.",
   path: "/about"
 });
 
@@ -14,6 +14,10 @@ const beliefs = [
   {
     title: "A company should decide what reaches its people's devices.",
     body: "That is Vamiq: a company's own app store and device management, under its own control."
+  },
+  {
+    title: "AI should earn its place inside the walls, not leak out of them.",
+    body: "That is how I advise on AI: start where it genuinely helps, keep sensitive data where it belongs, and build the governance a buyer or auditor will ask about."
   },
   {
     title: "Your time should be yours, even in a queue.",
@@ -54,8 +58,7 @@ export default function AboutPage() {
           <p className="eyebrow">My story</p>
           <div className="mt-6 space-y-6 text-[19px] leading-[1.75] text-body">
             <p>
-              I have spent more than thirteen years building production software, much of it for
-              iPhone and iPad. I have led iOS teams, shipped enterprise apps in Swift and Objective-C,
+              I have 15 years’ experience building production software, much of it for iPhone and iPad. I have led iOS teams, shipped enterprise apps in Swift and Objective-C,
               and spent a long time on the unglamorous questions that decide whether software
               survives: how it reaches people, who controls it, and what happens when something
               around it changes. I hold an MSc in Advanced Software Engineering from the University
@@ -88,7 +91,7 @@ export default function AboutPage() {
       <section className="py-20 md:py-28">
         <Container>
           <SectionHeading eyebrow="What I believe" title="Control belongs with the people who depend on the system." />
-          <div className="mt-12 grid gap-5 md:grid-cols-2">
+          <div className="mt-12 grid gap-5 md:grid-cols-3">
             {beliefs.map((item) => (
               <div key={item.title} className="rounded-[22px] border border-line bg-surface p-7">
                 <p className="font-display text-[22px] leading-snug text-strong">{item.title}</p>

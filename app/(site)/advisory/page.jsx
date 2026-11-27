@@ -6,6 +6,14 @@ const bookingUrl = "https://calendly.com/pradeepdahiya-scotitech/30min";
 
 const offers = [
   {
+    title: "AI strategy and adoption",
+    format: "Fixed scope, then monthly if you want it",
+    featured: true,
+    body:
+      "Where AI genuinely helps your business, and where it doesn't. Which data can safely go where, buying versus building, private or self-hosted options, and the controls a customer, buyer or auditor will ask about.",
+    outcome: "A practical AI plan: the first use cases, the data rules, the tools, and the order to roll them out."
+  },
+  {
     title: "Architecture review",
     format: "Fixed scope, usually one to two weeks",
     body:
@@ -55,6 +63,7 @@ const fit = {
     "Small and growing companies without a senior technical lead",
     "Founders about to commit to a build, a rebuild or a supplier",
     "Teams shipping iOS apps, or managing Apple and Windows devices",
+    "Leaders who want to use AI without losing control of their data",
     "Owners preparing for Cyber Essentials or a customer's security questionnaire"
   ],
   notFit: [
@@ -65,9 +74,9 @@ const fit = {
 };
 
 export const metadata = createMetadata({
-  title: "Technical advisory | Pradeep Dahiya",
+  title: "Technical and AI advisory | Pradeep Dahiya",
   description:
-    "Independent technical advice for small and growing companies: architecture reviews, company devices and security basics, mobile app delivery and an on-call technical advisor.",
+    "Independent technical and AI advice from Pradeep Dahiya, with 15 years’ experience in software: AI strategy and adoption, architecture reviews, company devices and security basics, mobile app delivery and an on-call advisor.",
   path: "/advisory"
 });
 
@@ -75,9 +84,9 @@ export default function AdvisoryPage() {
   return (
     <>
       <PageIntro
-        eyebrow="Technical advisory"
-        title="A senior technical opinion, without hiring one."
-        lead="I've spent more than 13 years building production software and leading iOS teams, and I founded ScotiTech in 2024. I help small and growing companies make technical decisions they won't regret."
+        eyebrow="Technical and AI advisory"
+        title="A senior technical and AI opinion, without hiring one."
+        lead="I have 15 years’ experience in software: building production systems, leading iOS teams and, as founder of ScotiTech, designing private AI systems and leading product architecture. I help companies make technology and AI decisions they won’t regret."
       >
         <div className="mt-9 flex flex-wrap gap-3">
           <ButtonLink href={bookingUrl} target="_blank" rel="noopener noreferrer">
@@ -92,10 +101,13 @@ export default function AdvisoryPage() {
 
       <section className="border-t border-line bg-surface py-20 md:py-24">
         <Container>
-          <SectionHeading eyebrow="What I offer" title="Four ways to work together." />
+          <SectionHeading eyebrow="What I offer" title="Five ways to work together." />
           <div className="mt-10 grid gap-5 md:grid-cols-2">
             {offers.map((offer) => (
-              <div key={offer.title} className="rounded-[22px] border border-line bg-canvas p-7">
+              <div
+                key={offer.title}
+                className={`rounded-[22px] border bg-canvas p-7 ${offer.featured ? "border-brand md:col-span-2 md:p-9" : "border-line"}`}
+              >
                 <p className="text-[13px] font-semibold uppercase tracking-[0.12em] text-muted">{offer.format}</p>
                 <h2 className="mt-3 text-[22px] font-semibold text-strong">{offer.title}</h2>
                 <p className="mt-3 text-[16px] leading-7">{offer.body}</p>

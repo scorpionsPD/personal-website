@@ -5,11 +5,11 @@ import { createMetadata } from "../../../lib/seo";
 const reasons = [
   {
     title: "Speaking and events",
-    body: "Talks and panels on device management, app distribution and building a product company."
+    body: "Talks and panels on adopting AI safely, device management, app distribution and building a product company."
   },
   {
     title: "Advice and reviews",
-    body: "Architecture reviews, device and security basics, and an on-call technical advisor for small and growing companies.",
+    body: "AI strategy and adoption, architecture reviews, device and security basics, and an on-call technical advisor.",
     href: "/advisory"
   },
   {

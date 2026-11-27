@@ -22,7 +22,9 @@ export const metadata = {
     "OnQ",
     "Apple device management",
     "private app store",
-    "technical advisory"
+    "technical advisory",
+    "AI advisory",
+    "AI strategy"
   ],
   category: "technology"
 };
