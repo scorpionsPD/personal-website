@@ -9,6 +9,7 @@ const pagesUpdated = new Date("2026-10-22");
 const staticRoutes = [
   { path: "/", priority: 1 },
   { path: "/work", priority: 0.9 },
+  { path: "/advisory", priority: 0.85 },
   { path: "/products/vamiq", priority: 0.85 },
   { path: "/products/onq", priority: 0.8 },
   { path: "/products/axos", priority: 0.8 },

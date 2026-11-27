@@ -9,7 +9,8 @@ const reasons = [
   },
   {
     title: "Advice and reviews",
-    body: "Architecture reviews and product strategy for teams building internal systems or bringing work in-house."
+    body: "Architecture reviews, device and security basics, and an on-call technical advisor for small and growing companies.",
+    href: "/advisory"
   },
   {
     title: "Partnerships",
@@ -52,6 +53,11 @@ export default function ContactPage() {
               <div key={item.title} className="rounded-[22px] border border-line bg-canvas p-6">
                 <h2 className="text-[18px] font-semibold text-strong">{item.title}</h2>
                 <p className="mt-2 text-[15px] leading-6">{item.body}</p>
+                {item.href && (
+                  <a href={item.href} className="mt-3 inline-block text-[15px] font-medium text-brand hover:text-brand-strong">
+                    See the advisory offer →
+                  </a>
+                )}
               </div>
             ))}
           </div>
