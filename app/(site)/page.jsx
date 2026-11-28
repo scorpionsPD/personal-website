@@ -7,9 +7,9 @@ import { awards, person, portraits, products, talks, vamiqMedia } from "../../li
 import { createMetadata, siteUrl } from "../../lib/seo";
 
 export const metadata = createMetadata({
-  title: "Pradeep Dahiya | Founder & Software Architect, ScotiTech",
+  title: "Pradeep Dahiya | Founder, CEO & Software Architect, ScotiTech",
   description:
-    "Pradeep Dahiya is founder and software architect of ScotiTech. He builds Vamiq, which helps businesses manage their devices, and OnQ for live queues, and advises companies on technology and AI."
+    "Pradeep Dahiya is founder, CEO and software architect of ScotiTech. He builds Vamiq, which helps businesses manage their devices, and OnQ for live queues, and advises companies on technology and AI."
 });
 
 const [vamiq, onq] = products;
@@ -88,7 +88,7 @@ export default function HomePage() {
               />
             </div>
             <figcaption className="mt-4 flex items-center justify-between text-[13px] text-muted">
-              <span>Founder &amp; Software Architect, ScotiTech Solutions</span>
+              <span>Founder | CEO | Software Architect, ScotiTech Solutions</span>
               <a href={person.linkedin} className="font-medium text-brand hover:text-brand-strong">
                 LinkedIn ↗
               </a>

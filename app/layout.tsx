@@ -8,7 +8,7 @@ import { createMetadata, personJsonLd, SITE_DESCRIPTION, siteUrl, websiteJsonLd 
 export const metadata = {
   metadataBase: new URL(siteUrl),
   ...createMetadata({
-    title: "Pradeep Dahiya | Founder & Software Architect, ScotiTech",
+    title: "Pradeep Dahiya | Founder, CEO & Software Architect, ScotiTech",
     description: SITE_DESCRIPTION
   }),
   applicationName: "Pradeep Dahiya",
